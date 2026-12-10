@@ -20,7 +20,7 @@
 • Pillow
 Установка и запуск
 1. Клонирование репозитория
-git clone https://github.com/garibovtimur0-cyber/django-blogicum-final.git
+git clone https://github.com/Xahoru31/Django-blogicum-final.git
 cd django-blogicum-final
 2. Создание виртуального окружения
 python3 -m venv venv
